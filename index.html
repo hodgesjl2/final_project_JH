@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <h1 id="app-title">Dashboard</h1>
+
+        <!-- Profile card that displays the user's information -->
+        <section id="profile-card">
+            <h2>Profile Card</h2>
+
+            <p><strong>Name:</strong> <span id="display-name"></span></p>
+
+            <p><strong>Email:</strong> <span id="display-email"></span></p>
+
+            <p>
+                <strong>Favorite Color:</strong>
+                <span id="display-color"></span>
+            </p>
+        </section>
+
+        <!-- Form used to update the profile card -->
+        <section class="form-section">
+            <h2>Update Your Profile</h2>
+
+            <form id="user-form">
+
+                <label for="name">Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="favorite-color">Favorite Color:</label>
+                <input
+                    type="color"
+                    id="favorite-color"
+                    value="#008000"
+                >
+<label for="background-color">Background Color:</label>
+<input type="color" id="background-color" value="#d9c5a5">
+
+<label for="heading-color">Heading Color:</label>
+<input type="color" id="heading-color" value="#000000">
+                <button type="submit">Update Profile</button>
+<p id="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+
+<section class="todo-section">
+    <h2>To-Do List</h2>
+
+    <input type="text" id="task-input" placeholder="Enter a task">
+    <button type="button" id="add-task">Add Task</button>
+
+    <p id="task-message" aria-live="polite"></p>
+
+    <button type="button" id="show-all">All Tasks</button>
+    <button type="button" id="show-completed">Completed Tasks</button>
+    <button type="button" id="clear-tasks">Clear Tasks</button>
+
+    <ul id="task-list"></ul>
+</section>
+
+<section class="api-section">
+    <h2>User Directory</h2>
+<p>Users and Contact Information.</p>
+    <button id="loadUsers">Load Users</button>
+    <button id="clearUsers">Clear Users</button>
+
+   <!-- Search and count users -->
+<label for="search-users">Search Users:</label>
+<input type="text" id="search-users" placeholder="Search by name, email or city">
+
+<p id="user-count">Users displayed: 0</p>
+<p id="userMessage"></p>
+<div id="userList"></div>
+
+    <!-- Form for adding new users through the API -->
+<h3>Add New User</h3>
+
+<form id="add-user-form">
+    <label for="new-name">Name:</label>
+    <input type="text" id="new-name" required>
+
+    <label for="new-email">Email:</label>
+    <input type="email" id="new-email" required>
+
+    <label for="new-phone">Phone:</label>
+    <input type="tel" id="new-phone" required>
+
+    <label for="new-city">City:</label>
+    <input type="text" id="new-city" required>
+
+    <button type="submit">Add User</button>
+</form>
+
+<p id="add-user-message" aria-live="polite"></p>
+
+</section>
+
+    </main>
+
+    <script src="dashboard_project.js"></script>
+
+</body>
+
+</html>

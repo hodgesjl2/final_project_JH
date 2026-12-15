@@ -1,0 +1,209 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #D9C5A5;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Main dashboard container */
+.dashboard {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: black;
+}
+
+/* Profile card */
+#profile-card {
+    background-color: white;
+    border: 2px solid #008000;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* Form section */
+.form-section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Form layout */
+#user-form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Text inputs */
+input {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Update button */
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #333333;
+}
+
+
+.todo-section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.todo-section h2 {
+    margin-bottom: 20px;
+}
+
+#task-input {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.todo-section button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px 5px 10px 0;
+    cursor: pointer;
+}
+
+.todo-section button:hover {
+    background-color: black;
+}
+
+#task-list {
+    padding-left: 20px;
+}
+
+#task-list li {
+    margin: 10px 0;
+}
+
+/* API User Data section */
+.api-section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#userList div {
+    padding: 8px;
+    margin-bottom: 5px;
+    background-color: #f5f0e8;
+    border-radius: 5px;
+}
+
+section h2 {
+    color: black;
+    border-bottom: 2px solid #D9C5A5;
+    padding-bottom: 10px;
+}
+
+section {
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid #008000;
+}
+
+.subtitle {
+    text-align: center;
+    color: black;
+    margin-bottom: 25px;
+}
+
+.api-section h3 {
+    border-bottom: 2px solid #D9C5A5;
+    padding-bottom: 10px;
+}
+
+/* New user form layout */
+#add-user-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#add-user-form button {
+    margin-top: 10px;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .dashboard {
+        width: 100%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    input {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    button {
+        margin-bottom: 5px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    #task-input {
+        width: 100%;
+    }
+}
+
+/* Prevent long user information from overflowing */
+#userList div {
+    overflow-wrap: anywhere;
+}
+
+/* User search and counter styling */
+#search-users {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+#user-count {
+    font-weight: bold;
+    color: #008000;
+}
+
+label[for="search-users"] {
+    display: block;
+    margin-top: 15px;
+}
